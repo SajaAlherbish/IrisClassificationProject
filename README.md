@@ -119,4 +119,14 @@ pip install flask scikit-learn pandas numpy
 -   The trained model is serialized and loaded by the Flask app for
     real-time inference.
 
+------------------------------------------------------------------------
+
+## 👥 Team Members
+- Saja Alherbish  
+- Aryam Aldayhani  
+- Razan Alomari  
+- Alanoud Almazrua 
+
+
+
 
