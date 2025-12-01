@@ -122,7 +122,7 @@ pip install flask scikit-learn pandas numpy
 ------------------------------------------------------------------------
 
 ## 👥 Team Members
-- Saja Alherbish  
+- Saja Alhirbish  
 - Aryam Aldayhani  
 - Razan Alomari  
 - Alanoud Almazrua 
