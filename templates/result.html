@@ -78,8 +78,13 @@
    
     <div class="card">
         <div class="flower">🌸</div>
+        {% if success %}
         <h1>Prediction Successful!</h1>
         <h3><b style="color:#e75480;">{{ prediction_text }}</b></h3>
+    {% else %}
+        <h1 style="color: #c40032;">Prediction Failed</h1>
+        <h3><b style="color:#c40032;">{{ prediction_error }}</b></h3>
+    {% endif %}
         <p>Thank you for using our Iris Classifier 💕</p>
         <a href="/">← Make Another Prediction</a>
     </div>
