@@ -65,9 +65,8 @@ def predict():
     if startup_error:
         return render_template(
             'result.html',
-            prediction_text=f"Error: {startup_error}"
-        )
-
+            success=False,
+            prediction_error=f"Error: {startup_error}" )
     # Read form inputs safely
     try:
         sepal_length = float(request.form.get('sepal_length', '').strip())
@@ -78,22 +77,21 @@ def predict():
     except Exception as e:
         return render_template(
             'result.html',
-            prediction_text=f"Invalid input: {e}"
-        )
-
+            success=False,
+            prediction_error=f"Invalid input: {e}" )
     # Make prediction
     try:
         prediction = predict_species(features)
     except Exception as e:
         return render_template(
             'result.html',
-            prediction_text=f"Error during prediction: {e}"
-        )
+            success=False,
+            prediction_error=f"Error during prediction: {e}" )
 
     return render_template(
         'result.html',
-        prediction_text=f'The predicted Iris species is {prediction.capitalize()}'
-    )
+        success=True,
+        prediction_text=f'The predicted Iris species is {prediction.capitalize()}')
 
 
 if __name__ == '__main__':
