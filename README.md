@@ -8,10 +8,11 @@ In addition to the model, a lightweight and user-friendly **Flask-based
 web interface** allows users to input measurements and receive immediate
 predictions.
 
-This project demonstrates: - Data preprocessing\
-- Model training and evaluation\
-- Object-oriented programming (OOP) approach\
-- Integration of ML model with a web application\
+This project demonstrates: 
+- Data preprocessing
+- Model training and evaluation
+- Object-oriented programming (OOP) approach
+- Integration of ML model with a web application
 - GUI built with Flask for interactive prediction
 
 ------------------------------------------------------------------------
@@ -21,13 +22,14 @@ This project demonstrates: - Data preprocessing\
 We use the classic **Iris dataset** containing 150 samples of three
 species:
 
--   *Iris-setosa*\
--   *Iris-versicolor*\
+-   *Iris-setosa*
+-   *Iris-versicolor*
 -   *Iris-virginica*
 
-Each sample contains four features: - Sepal Length (cm)\
-- Sepal Width (cm)\
-- Petal Length (cm)\
+Each sample contains four features: 
+- Sepal Length (cm)
+- Sepal Width (cm)
+- Petal Length (cm)
 - Petal Width (cm)
 
 ------------------------------------------------------------------------
@@ -36,10 +38,11 @@ Each sample contains four features: - Sepal Length (cm)\
 
 The classification model (Logistic Regression) was trained using the iris dataset.
 
-Key steps included: - Loading and exploring the dataset\
-- Splitting into training and testing sets\
-- Model training using scikit-learn\
-- Performance evaluation (accuracy score, confusion matrix.)\
+Key steps included: 
+- Loading and exploring the dataset
+- Splitting into training and testing sets
+- Model training using scikit-learn
+- Performance evaluation (accuracy score, confusion matrix.)
 - Saving the trained model for later use in the Flask app
 
 The model is encapsulated using **object-oriented programming
