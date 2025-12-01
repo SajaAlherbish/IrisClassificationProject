@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Iris Prediction Result</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #000000ff, #fff5fa);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: #fff;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 380px;
+            animation: fadeIn 1s ease-in-out;
+        }
+        h1 {
+            color: #e75480;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        h3 {
+            color: #333;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        p {
+            color: #555;
+            font-size: 16px;
+        }
+        a {
+            display: inline-block;
+            margin-top: 25px;
+            text-decoration: none;
+            background-color: #e75480;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+        a:hover {
+            background-color: #ff8fa3;
+        }
+        .flower {
+            font-size: 70px;
+            margin-bottom: 15px;
+            animation: float 2s infinite ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .video-bg { position: fixed; inset: 0; top:0; right:0; bottom:0; left:0; overflow: hidden; z-index: -1; }
+.video-bg video { position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%; width: auto; height: 100vh; transform: translate(-50%, -50%); object-fit: cover; background: black; } 
+    </style>
+</head>
+<body>
+    
+<div class="video-bg">
+    <video autoplay muted loop playsinline>
+      <source src="https://cdn.pixabay.com/video/2024/07/18/221790_tiny.mp4" type="video/mp4">
+    </video>
+</div>
+
+   
+    <div class="card">
+        <div class="flower">🌸</div>
+        <h1>Prediction Successful!</h1>
+        <h3><b style="color:#e75480;">{{ prediction_text }}</b></h3>
+        <p>Thank you for using our Iris Classifier 💕</p>
+        <a href="/">← Make Another Prediction</a>
+    </div>
+</body>
+</html>
